@@ -1,0 +1,270 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 100%;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        background-color: #2B2B2B;
+        color: #FFFFFF;
+}
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 34px 50px;
+    background-color: #2B2B2B;
+
+}
+a{
+ color: #FFFFFF;
+font-weight: 600px;
+font-size: 16px;
+line-height: 140%;
+letter-spacing: 0%;
+text-align: center;
+text-decoration: none;
+}
+.links{
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+.button{
+    display: flex;
+gap: 8px;
+}
+button{
+    display: flex;
+    padding: 20px 30px;
+    color: #FFFFFF;
+background-color:     #A259FF;
+border-radius: 20px;
+align-items: center;
+border: none;
+}
+header{
+    display: flex;
+    padding: 0 8rem;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.headtext{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.headtext h1{
+font-weight: 600px;
+font-size: 87px;
+line-height: 110.00000000000001%;
+letter-spacing: 0%;
+vertical-align: middle;
+text-transform: capitalize;
+color: #FFFFFF;
+}
+.headtext p{
+font-weight: 400px;
+font-size: 32px;
+line-height: 160%;
+letter-spacing: 0%;
+text-transform: capitalize;
+color: #FFFFFF;
+}
+.cost{
+    display: flex;
+    gap: 28px;
+}
+.cost h3{
+    font-size: 30px;
+    color: #FFFFFF;
+}
+.card{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    color: #FFFFFF;
+}
+.card img{
+    width: 300px;
+}
+.card1{
+    display: flex;
+    justify-content: space-between;
+    padding: 0 4rem;
+    margin-top: 30px;
+}
+.secttext{
+    padding: 70px 4rem;
+}
+ h2{
+color: #FFFFFF;
+font-family: Work Sans;
+font-weight: 600px;
+font-style: SemiBold;
+font-size: 38px;
+line-height: 120%;
+letter-spacing: 0%;
+
+}
+ p{
+    font-family: Work Sans;
+font-weight: 400px;
+font-style: Regular;
+font-size: 22px;
+line-height: 160%;
+letter-spacing: 0%;
+text-transform: capitalize;
+color: white;
+}
+main{
+    display: flex;
+    justify-content: space-between;
+    padding: 80px 4rem;
+}
+.button1{
+padding: 20px 50px;
+background: none;
+border: 2px #A259FF;
+
+}
+.cardimg{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+  width: 240px;
+height: 238px;
+gap: 20px;
+border-radius: 20px;
+padding: 20px;
+
+    border: none;
+    background-color: #3B3B3B;
+}
+.cards1{
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 115px;
+    
+}
+.third{
+    margin-top: 50px;
+    padding: 0 4rem;
+}
+.iconimg{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 370px;
+    width: 260px;
+    background-color: #3B3B3B;
+    border-radius: 20px;
+}
+.iconcard{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+margin-top: 30px;
+}
+.minicards{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+    align-items: center;
+    background-color: #3B3B3B;
+width: 330px;
+height: 469px;
+opacity: 1;
+border-radius: 20px;
+
+}
+.bidgard{
+    display: flex;
+    justify-content: space-between;
+}
+.fourth{
+    padding: 70px 4rem;
+}
+.sixcards{
+    width: 330px;
+height: 439px;
+gap: 20px;
+border-radius: 20px;
+padding-top: 10px;
+padding-right: 30px;
+padding-bottom: 30px;
+padding-left: 30px;
+background-color: #3B3B3B;
+text-align: center;
+align-items: center;
+display: flex;
+flex-direction: column;
+gap: 8px;
+}
+.sixcards h2{
+
+font-weight: 600px;
+font-size: 22px;
+line-height: 140%;
+letter-spacing: 0%;
+text-align: center;
+text-transform: capitalize;
+
+}
+.sixcards p{
+
+font-weight: 400px;
+font-style: Regular;
+font-size: 16px;
+line-height: 140%;
+letter-spacing: 0%;
+text-align: center;
+
+}
+.sixcard{
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 4rem;
+}
+.sevens{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #3B3B3B;
+    padding: 60px 60px;
+    width: 1050px;
+height: 430px;
+gap: 80px;
+opacity: 1;
+border-radius: 20px;
+padding: 60px;
+
+}
+.seven{
+    padding: 80px ;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+.seven2{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 100px;
+    .first{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+}
